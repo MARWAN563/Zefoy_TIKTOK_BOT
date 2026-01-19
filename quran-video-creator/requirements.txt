@@ -1,0 +1,42 @@
+# Quran Video Creator - Requirements
+# متطلبات مشروع إنشاء فيديوهات القرآن الكريم
+
+# Video Processing / معالجة الفيديو
+moviepy==1.0.3
+imageio==2.33.1
+imageio-ffmpeg==0.4.9
+opencv-python==4.8.1.78
+
+# Image Processing / معالجة الصور
+Pillow==10.1.0
+
+# Audio Processing / معالجة الصوت
+gTTS==2.4.0
+pydub==0.25.1
+
+# HTTP Requests / طلبات HTTP
+requests==2.31.0
+
+# CLI Interface / واجهة سطر الأوامر
+click==8.1.7
+colorama==0.4.6
+
+# Environment Variables / متغيرات البيئة
+python-dotenv==1.0.0
+
+# Optional: Advanced Audio Processing / اختياري: معالجة صوت متقدمة
+# scipy==1.11.4
+# numpy==1.26.2
+
+# Note: ffmpeg is also required and should be installed separately
+# ملاحظة: ffmpeg مطلوب أيضاً ويجب تثبيته بشكل منفصل
+#
+# Windows:
+#   - Download from: https://www.gyan.dev/ffmpeg/builds/
+#   - Or install via chocolatey: choco install ffmpeg
+#
+# Linux (Ubuntu/Debian):
+#   sudo apt-get install ffmpeg
+#
+# macOS:
+#   brew install ffmpeg
